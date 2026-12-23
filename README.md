@@ -13,6 +13,10 @@ A local AI-assisted meeting note-taker that captures audio, transcribes speech a
 
 A personal recipe-management application for organising recipes into a searchable collection. Recipes can be grouped by category and retained alongside their source references, making it easier to manage, find and revisit favourite recipes.
 
+## Robot Dreams
+
+A desktop visual experimentation application exploring generative patterns, animation and artificial intelligence concepts.
+
 ## Quant Engine
 
 An applied-AI and quantitative research platform for exploring historical financial-market data, identifying patterns, developing price forecasting models and ranking model-generated opportunities. The development approach includes backtesting and forward testing to evaluate model behaviour and forecast performance.
